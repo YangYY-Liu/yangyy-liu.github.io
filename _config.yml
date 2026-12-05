@@ -24,12 +24,9 @@ author:
   avatar           : "/figures/me.jpg"
   bio              : "Ph.D. Student"
   interests        :
-    - Multimodal Learning
+    - Agentic RL
+    - MLLM
     - Medical Imaging
-    - Explainable AI
-    - Concept Bottleneck Models
-    - Vision-Language Models
-    - Image Registration
   location         : "Chengdu, China"
   employer         : "University of Electronic Science and Technology of China"
   pubmed           :
