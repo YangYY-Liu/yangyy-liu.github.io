@@ -1,6 +1,6 @@
 <h1 id="-education">🎓 Education</h1>
 
-<div class="homepage-scroll" role="region" aria-labelledby="-education" tabindex="0" markdown="1">
+<div class="homepage-scroll" markdown="1">
 
 - *12/2022 – Present*
   Ph.D. Student, Brain and Intelligence Lab, University of Electronic Science and Technology of China, supervised by Prof. Shi Gu.
@@ -11,7 +11,7 @@
 
 <h1 id="-experiences">💻 Experiences</h1>
 
-<div class="homepage-scroll" role="region" aria-labelledby="-experiences" tabindex="0" markdown="1">
+<div class="homepage-scroll" markdown="1">
 
 - *09/2025 – 03/2026*
   Research Intern, Medical AI Lab, [Alibaba DAMO Academy](https://damo.alibaba.com/). Worked on multimodal medical large models and fine-grained concept grounding.

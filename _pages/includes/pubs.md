@@ -2,7 +2,7 @@
 
 <sup>*</sup> Equal contribution.
 
-<div class="homepage-scroll homepage-scroll--publications" role="region" aria-labelledby="-publications" tabindex="0" markdown="1">
+<div class="homepage-scroll" markdown="1">
 
 <div class="paper-box">
   <div class="paper-box-image">
@@ -19,7 +19,7 @@ Yuyang Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Zequn Xie<sup>*</sup>, Junjie W
 
 *Technical Report, 2026*
 
-[[arXiv](https://arxiv.org/abs/2611.17041)]
+[arXiv](https://arxiv.org/abs/2611.17041)
   </div>
 </div>
 
@@ -38,7 +38,7 @@ Yuyang Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Zequn Xie<sup>*</sup>, Junjie W
 
 *Conference on Empirical Methods in Natural Language Processing (**EMNLP 2026**), Main Conference, CCF-B*
 
-[[Paper](https://arxiv.org/abs/2606.04911)] [[Project Page](https://yangyy-liu.github.io/BreastGPT.io/)] [[Code](https://anonymous.4open.science/r/BreastGPT)] [[Dataset](https://www.modelscope.cn/datasets/YYangYang/BreastStage)]
+[Paper](https://arxiv.org/abs/2606.04911) [Project Page](https://yangyy-liu.github.io/BreastGPT.io/) [Code](https://anonymous.4open.science/r/BreastGPT) [Dataset](https://www.modelscope.cn/datasets/YYangYang/BreastStage)
   </div>
 </div>
 
@@ -57,7 +57,7 @@ Bingguang Hao<sup>*</sup>, Zengzhuang Xu<sup>*</sup>, Yuntao Wen<sup>*</sup>, Xi
 
 *Conference on Empirical Methods in Natural Language Processing (**EMNLP 2026**), Main Conference, CCF-B*
 
-[[Paper](https://arxiv.org/abs/2601.01498)] [[Code](https://github.com/inclusionAI/AWorld-RL/tree/main/FunReason-MT)] [[Dataset](https://huggingface.co/datasets/Bingguang/HardGen)]
+[Paper](https://arxiv.org/abs/2601.01498) [Code](https://github.com/inclusionAI/AWorld-RL/tree/main/FunReason-MT) [Dataset](https://huggingface.co/datasets/Bingguang/HardGen)
   </div>
 </div>
 
@@ -95,7 +95,7 @@ Paper coming soon.
 
 *IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR 2026**), CCF-A, **Highlight***
 
-[[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Rounded_or_Streamlined_Head_Bridging_Concept_Bottleneck_Models_and_Attribute-Described_CVPR_2026_paper.html)] [[Code](https://github.com/YangYY-Liu/OACBM)] [[Dataset](https://github.com/YangYY-Liu/OA-CBM-dataset)]
+[Paper](https://openaccess.thecvf.com/content/CVPR2026/html/Liu_Rounded_or_Streamlined_Head_Bridging_Concept_Bottleneck_Models_and_Attribute-Described_CVPR_2026_paper.html) [Code](https://github.com/YangYY-Liu/OACBM) [Dataset](https://github.com/YangYY-Liu/OA-CBM-dataset)
   </div>
 </div>
 
@@ -114,7 +114,7 @@ Jiao Qu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Mengmei Zhang, ..., Su Lui
 
 ***BMC Medicine**, 2026, JCR Q1 (Student first author)*
 
-[[Paper](https://link.springer.com/article/10.1186/s12916-026-04889-7)]
+[Paper](https://link.springer.com/article/10.1186/s12916-026-04889-7)
   </div>
 </div>
 
@@ -133,7 +133,7 @@ Zengzhuang Xu<sup>*</sup>, Bingguang Hao<sup>*</sup>, Zechuan Wang<sup>*</sup>, 
 
 *Ant Group Inclusion AI Technical Report (Core Contributor)*
 
-[[arXiv](https://arxiv.org/abs/2510.24645)]
+[arXiv](https://arxiv.org/abs/2510.24645)
   </div>
 </div>
 <div class="paper-box">
@@ -151,7 +151,7 @@ Zengzhuang Xu<sup>*</sup>, Bingguang Hao<sup>*</sup>, Zechuan Wang<sup>*</sup>, 
 
 *IEEE/CVF Conference on Computer Vision and Pattern Recognition (**CVPR 2025**), CCF-A*
 
-[[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Hybrid_Concept_Bottleneck_Models_CVPR_2025_paper.html)]
+[Paper](https://openaccess.thecvf.com/content/CVPR2025/html/Liu_Hybrid_Concept_Bottleneck_Models_CVPR_2025_paper.html)
   </div>
 </div>
 
@@ -170,7 +170,7 @@ Yifan Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Yue Yang, Michael S. Yao, Wenli 
 
 ***Nature Communications**, 2025 (Student first author)*
 
-[[Paper](https://www.nature.com/articles/s41467-025-58801-7)] [[arXiv](https://arxiv.org/abs/2403.05606)] [[Code](https://github.com/brain-intelligence-lab/MMCBM)]
+[Paper](https://www.nature.com/articles/s41467-025-58801-7) [arXiv](https://arxiv.org/abs/2403.05606) [Code](https://github.com/brain-intelligence-lab/MMCBM)
   </div>
 </div>
 
@@ -189,7 +189,7 @@ Yifan Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Yue Yang, Michael S. Yao, Wenli 
 
 *International Conference on Medical Image Computing and Computer-Assisted Intervention (**MICCAI 2023**), CCF-B*
 
-[[Paper](https://link.springer.com/chapter/10.1007/978-3-031-43999-5_51)] [[arXiv](https://arxiv.org/abs/2310.11040)]
+[Paper](https://link.springer.com/chapter/10.1007/978-3-031-43999-5_51) [arXiv](https://arxiv.org/abs/2310.11040)
   </div>
 </div>
 
