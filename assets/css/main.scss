@@ -223,24 +223,29 @@
       margin-bottom: 0.18em;
     }
 
-    // category kicker: deliberately not a pill, so it never reads as a link chip
+    // category label: plain bracketed text, never confusable with the link chips
     .paper-tag {
       display: inline-block;
-      margin-right: 0.55rem;
+      margin-right: 0.5rem;
       color: #6a4fa3;
-      font-size: 0.62em;
-      font-weight: 700;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
+      font-size: 0.68em;
+      font-weight: 600;
+      letter-spacing: 0.02em;
       white-space: nowrap;
-      vertical-align: 0.14em;
+      vertical-align: 0.08em;
 
-      &::after {
-        content: "·";
-        margin-left: 0.55rem;
+      &::before {
+        content: "[";
+        margin-right: 0.1rem;
         color: #b9bec3;
         font-weight: 400;
-        letter-spacing: 0;
+      }
+
+      &::after {
+        content: "]";
+        margin-left: 0.1rem;
+        color: #b9bec3;
+        font-weight: 400;
       }
     }
 
