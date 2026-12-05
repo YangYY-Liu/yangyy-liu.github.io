@@ -6,7 +6,7 @@
   <div class="paper-box-image">
     <div>
       <a class="paper-figure" href="/figures/projects/lingsante.png" title="LingSante-3.1-flash performance overview">
-        <img src="/figures/projects/lingsante.png" alt="LingSante-3.1-flash performance overview">
+        <img src="/figures/projects/thumbs/lingsante.webp" alt="LingSante-3.1-flash performance overview">
       </a>
     </div>
   </div>
@@ -25,7 +25,7 @@ LingSante Team, Ant Group (Inclusion AI)
   <div class="paper-box-image">
     <div>
       <a class="paper-figure" href="/figures/projects/ling-3.0-flash-sante.png" title="Ling-3.0-flash-Sante benchmark results on healthcare, reasoning, deep research, and agentic tasks">
-        <img src="/figures/projects/ling-3.0-flash-sante.png" alt="Ling-3.0-flash-Sante benchmark results on healthcare, reasoning, deep research, and agentic tasks" loading="lazy" width="1600" height="1665">
+        <img src="/figures/projects/thumbs/ling-3.0-flash-sante.webp" alt="Ling-3.0-flash-Sante benchmark results on healthcare, reasoning, deep research, and agentic tasks" loading="lazy" width="640" height="666">
       </a>
     </div>
   </div>
