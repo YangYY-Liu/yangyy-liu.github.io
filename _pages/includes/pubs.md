@@ -26,7 +26,7 @@ LingSante Team, Ant Group (Inclusion AI)
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <img src="/figures/projects/ling-3.0-flash-sante.png" alt="" loading="lazy" width="600" height="712">
+      <img src="/figures/projects/ling-3.0-flash-sante.png" alt="Ling-3.0-flash-Sante benchmark results on healthcare, reasoning, deep research, and agentic tasks" loading="lazy" width="1600" height="1665">
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
