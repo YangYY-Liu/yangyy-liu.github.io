@@ -1,6 +1,6 @@
 # 🚀 Model Releases
 
-<div class="homepage-scroll homepage-scroll--models" role="region" aria-labelledby="-model-releases" tabindex="0" markdown="1">
+<div class="homepage-scroll" markdown="1">
 
 <div class="paper-box">
   <div class="paper-box-image">

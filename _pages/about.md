@@ -10,7 +10,7 @@ redirect_from:
 
 <span class="anchor" id="about-me"></span>
 
-<div class="homepage-scroll homepage-bio" role="region" aria-label="About Me" tabindex="0" markdown="1">
+<div class="homepage-scroll homepage-bio" markdown="1">
 
 I am a Ph.D. student at the [University of Electronic Science and Technology of China (UESTC)](https://en.uestc.edu.cn/), supervised by Prof. Shi Gu at the Brain and Intelligence Lab. I received my Bachelor's degree in Computer Science and Technology (Big Data) from [Xidian University](https://en.xidian.edu.cn/) in 2020.
 
@@ -20,7 +20,7 @@ My research interests include multimodal learning, medical imaging, explainable 
 
 # 📰 News
 
-<div class="homepage-scroll homepage-news" role="region" aria-labelledby="-news" tabindex="0" markdown="1">
+<div class="homepage-scroll homepage-news" markdown="1">
 
 - <span class="news-tag news-tag--model">Model</span> <time datetime="2026-11">11/2026</time> <span>Released [**LingSante-3.1-flash**](https://developer.ant-ling.com/en/blogs/lingsante-3.1-flash), an open-weight 560B medical model for medical reasoning and long-horizon clinical workflows, with **Ant Group Inclusion AI**.</span>
 - <span class="news-tag news-tag--paper">Paper</span> <time datetime="2026-11">11/2026</time> <span>Released a [technical report](https://arxiv.org/abs/2611.17041) on **efficient multi-agent deep research** in collaboration with **Ant Group**.</span>
@@ -28,9 +28,15 @@ My research interests include multimodal learning, medical imaging, explainable 
 - <span class="news-tag news-tag--paper">Paper</span> <time datetime="2026-08">08/2026</time> <span>Three papers were accepted to the **EMNLP 2026 Main Conference** (CCF-B).</span>
 - <span class="news-tag news-tag--paper">Paper</span> <time datetime="2026">2026</time> <span>One paper was accepted by **CVPR 2026** as a **Highlight** (CCF-A).</span>
 - <span class="news-tag news-tag--paper">Paper</span> <time datetime="2026">2026</time> <span>One paper was accepted by **BMC Medicine** (JCR Q1).</span>
+
+<details class="news-archive" markdown="1">
+<summary>Earlier news (2023–2025)</summary>
+
 - <span class="news-tag news-tag--paper">Paper</span> <time datetime="2025">2025</time> <span>One paper was accepted by **CVPR 2025** (CCF-A).</span>
 - <span class="news-tag news-tag--paper">Paper</span> <time datetime="2025">2025</time> <span>One paper was accepted by **Nature Communications**.</span>
 - <span class="news-tag news-tag--paper">Paper</span> <time datetime="2023-10">10/2023</time> <span>One paper was accepted by **MICCAI 2023** (CCF-B).</span>
+
+</details>
 
 </div>
 
