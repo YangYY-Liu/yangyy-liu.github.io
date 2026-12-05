@@ -124,10 +124,9 @@
 .paper-box {
   display: grid;
   grid-template-areas: "text" "image";
-  gap: 0.5rem 1rem;
-  align-items: start;
+  gap: 0.4rem 0.85rem;
   border-bottom: 1px solid $border-color;
-  padding-block: 0.65rem;
+  padding-block: 0.6rem;
 
   &:last-child {
     border-bottom: 0;
@@ -135,13 +134,17 @@
 
   @include breakpoint($medium) {
     grid-template-areas: "image text";
-    grid-template-columns: minmax(0, 15%) minmax(0, 1fr);
+    grid-template-columns: 8.5rem minmax(0, 1fr);
   }
 
   .paper-box-image {
     grid-area: image;
     width: 100%;
     max-width: 9rem;
+
+    > div {
+      height: 100%;
+    }
 
     img {
       display: block;
@@ -154,17 +157,44 @@
       border-radius: 3px;
       background-color: $code-background-color;
     }
+
+    @include breakpoint($medium) {
+      max-width: none;
+
+      img {
+        height: 100%;
+        aspect-ratio: auto;
+      }
+    }
   }
 
   .paper-box-text {
     grid-area: text;
     min-width: 0;
+    line-height: 1.45;
 
     p {
-      margin-bottom: 0.4em;
+      margin-bottom: 0.22em;
+    }
+
+    p:first-child {
+      font-size: 1.02em;
+      line-height: 1.35;
+      margin-bottom: 0.18em;
+    }
+
+    em {
+      font-size: 0.9em;
+      color: $gray;
+
+      strong {
+        color: #174ea6;
+        font-weight: 600;
+      }
     }
 
     p:last-child {
+      margin-top: 0.35em;
       margin-bottom: 0;
 
       a {
@@ -189,25 +219,4 @@ h1:before, .anchor:before {
     width: 0;
     height: $scroll_offset;
     margin-top: -$scroll_offset;
-}
-
-.venue-badge {
-    display: inline-block;
-    margin-bottom: .2rem;
-    padding: .2rem .65rem;
-    border: 1px solid #b8cdf5;
-    border-radius: 999px;
-    color: #174ea6;
-    background-color: #eef4ff;
-    font-size: .7em;
-    font-weight: 600;
-    line-height: 1.35;
-    letter-spacing: .02em;
-    white-space: nowrap;
-}
-
-.venue-badge--highlight {
-    border-color: #efc76f;
-    color: #865d00;
-    background-color: #fff7df;
 }

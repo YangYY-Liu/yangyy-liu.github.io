@@ -9,8 +9,6 @@
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="venue-badge">Model Release</span>
-
 **LingSante: From Reasoning to Real-World Workflows, Pushing the Frontier of Open Medical Intelligence**
 
 LingSante Team, Ant Group (Inclusion AI)
@@ -28,8 +26,6 @@ LingSante Team, Ant Group (Inclusion AI)
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="venue-badge">Model Release</span>
-
 **Ling-3.0-flash-Sante**
 
 Ant Group (Inclusion AI)

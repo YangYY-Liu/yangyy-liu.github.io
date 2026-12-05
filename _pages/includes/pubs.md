@@ -11,8 +11,6 @@
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="venue-badge">Technical Report</span>
-
 **From Delegation to Coordination: Learning Efficient Multi-Agent Deep Research**
 
 Yuyang Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Zequn Xie<sup>*</sup>, Junjie Wang, Dan Yang, Zhehao Tan, Ding-Chu Zhang, Junming Yang, Yue Shen, Jian Wang, Jinjie Gu
@@ -30,8 +28,6 @@ Yuyang Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Zequn Xie<sup>*</sup>, Junjie W
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="venue-badge">EMNLP 2026</span>
-
 **BreastGPT: A Multimodal Large Language Model for the Full Spectrum of Breast Cancer Clinical Routine**
 
 **Yang Liu**, Jiajin Zhang, Danyang Tu, Yaojun Hu, Jiao Qu, Jiuyu Zhang, Yu Shi, Wei Fang, Shi Gu, Ling Zhang, Yingda Xia
@@ -49,8 +45,6 @@ Yuyang Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Zequn Xie<sup>*</sup>, Junjie W
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="venue-badge">EMNLP 2026</span>
-
 **From Failure to Mastery: Generating Hard Samples for Tool-use Agents**
 
 Bingguang Hao<sup>*</sup>, Zengzhuang Xu<sup>*</sup>, Yuntao Wen<sup>*</sup>, Xinyi Xu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Tong Zhao, Maolin Wang, Long Chen, Dong Wang, Yicheng Chen, Cunyin Peng, Xiangyu Zhao, Chenyi Zhuang, Ji Zhang
@@ -68,8 +62,6 @@ Bingguang Hao<sup>*</sup>, Zengzhuang Xu<sup>*</sup>, Yuntao Wen<sup>*</sup>, Xi
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="venue-badge">EMNLP 2026</span>
-
 **SeVeR: Selective Visual Exposure for Multimodal Medical Image Question Answering**
 
 Yaojun Hu<sup>*</sup>, Danyang Tu<sup>*</sup>, **Yang Liu**, Jiajin Zhang, Yingda Xia, Jian Wu, Haochao Ying, Ling Zhang
@@ -87,8 +79,6 @@ Paper coming soon.
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="venue-badge venue-badge--highlight">CVPR 2026 · Highlight</span>
-
 **Rounded or Streamlined Head? Bridging Concept Bottleneck Models and Attribute-Described Object Parts**
 
 **Yang Liu**, Jiajin Zhang, Yaojun Hu, Bingguang Hao, Xin Cao, Yingda Xia, Danyang Tu, Shi Gu, Ling Zhang
@@ -106,8 +96,6 @@ Paper coming soon.
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="venue-badge">BMC Medicine · 2026</span>
-
 **Multiparameter concept-based interpretable model for early breast cancer diagnosis and structured reporting: a multi-center, multi-reader, radiologist-in-the-loop study**
 
 Jiao Qu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Mengmei Zhang, ..., Su Lui
@@ -125,8 +113,6 @@ Jiao Qu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Mengmei Zhang, ..., Su Lui
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="venue-badge">Technical Report</span>
-
 **FunReason-MT Technical Report: Advanced Data Synthesis Solution for Real-world Multi-Turn Tool-use**
 
 Zengzhuang Xu<sup>*</sup>, Bingguang Hao<sup>*</sup>, Zechuan Wang<sup>*</sup>, Yuntao Wen<sup>*</sup>, Maolin Wang<sup>*</sup>, **Yang Liu<sup>*</sup>**, ..., Shi Gu
@@ -143,8 +129,6 @@ Zengzhuang Xu<sup>*</sup>, Bingguang Hao<sup>*</sup>, Zechuan Wang<sup>*</sup>, 
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="venue-badge">CVPR 2025</span>
-
 **Hybrid Concept Bottleneck Models**
 
 **Yang Liu**, Tianwei Zhang, Shi Gu
@@ -162,8 +146,6 @@ Zengzhuang Xu<sup>*</sup>, Bingguang Hao<sup>*</sup>, Zechuan Wang<sup>*</sup>, 
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="venue-badge">Nature Communications · 2025</span>
-
 **A concept-based interpretable model for the diagnosis of choroid neoplasias using multimodal data**
 
 Yifan Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Yue Yang, Michael S. Yao, Wenli Yang, Xuehui Shi, Lihong Yang, Dongjun Li, Yueming Liu, James C. Gee, Xuan Yang, Wenbin Wei, Shi Gu
@@ -181,8 +163,6 @@ Yifan Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Yue Yang, Michael S. Yao, Wenli 
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="venue-badge">MICCAI 2023</span>
-
 **Co-learning Semantic-Aware Unsupervised Segmentation for Pathological Image Registration**
 
 **Yang Liu**, Shi Gu
