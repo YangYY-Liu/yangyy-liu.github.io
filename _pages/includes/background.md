@@ -3,7 +3,7 @@
 <div class="homepage-scroll" markdown="1">
 
 - *12/2022 – Present*
-  Ph.D. Student, Brain and Intelligence Lab, University of Electronic Science and Technology of China, supervised by Prof. Shi Gu.
+  Ph.D. Student, Brain and Intelligence Lab, University of Electronic Science and Technology of China, supervised by Prof. [Shi Gu](https://guslab.org/).
 - *Graduated in 2020*
   B.E. in Computer Science and Technology (Big Data), Xidian University.
 
@@ -18,6 +18,6 @@
 - *06/2025 – 09/2025*
   Research Intern, Inclusion AI, Ant Group. Focused on data synthesis frameworks for multi-turn tool use in real-world LLM applications.
 - *12/2022 – Present*
-  Ph.D. Student, Brain and Intelligence Lab, UESTC, supervised by Prof. Shi Gu.
+  Ph.D. Student, Brain and Intelligence Lab, UESTC, supervised by Prof. [Shi Gu](https://guslab.org/).
 
 </div>
