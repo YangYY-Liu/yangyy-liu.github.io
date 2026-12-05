@@ -2,6 +2,8 @@
 
 <sup>*</sup> Equal contribution.
 
+<div class="homepage-scroll homepage-scroll--publications" role="region" aria-labelledby="-publications" tabindex="0" markdown="1">
+
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
@@ -18,6 +20,25 @@ LingSante Team, Ant Group (Inclusion AI)
 *LingSante-3.1-flash: open-weight medical model (560B MoE, 25B activated per token, 1M context), released 11/2026 under MIT License.*
 
 [[Blog](https://developer.ant-ling.com/en/blogs/lingsante-3.1-flash)] [[Models](https://huggingface.co/inclusionAI/LingSante-3.1-flash)] [[ModelScope](https://www.modelscope.cn/models/inclusionAI/LingSante-3.1-flash)]
+  </div>
+</div>
+
+<div class="paper-box">
+  <div class="paper-box-image">
+    <div>
+      <img src="/figures/projects/ling-3.0-flash-sante.png" alt="" loading="lazy" width="600" height="712">
+    </div>
+  </div>
+  <div class="paper-box-text" markdown="1">
+<span class="venue-badge">Model Release</span>
+
+**Ling-3.0-flash-Sante**
+
+Ant Group (Inclusion AI)
+
+*An open-weight model based on Ling-3.0-flash for medical reasoning and tool-assisted healthcare research. It has 124B total parameters (5.1B active per token) and a 256K-token context window. The weights were released in October 2026 under the MIT License.*
+
+[[Hugging Face](https://huggingface.co/inclusionAI/Ling-3.0-flash-Sante)] [[ModelScope](https://www.modelscope.cn/models/inclusionAI/Ling-3.0-flash-Sante)]
   </div>
 </div>
 
@@ -208,4 +229,6 @@ Yifan Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Yue Yang, Michael S. Yao, Wenli 
 
 [[Paper](https://link.springer.com/chapter/10.1007/978-3-031-43999-5_51)] [[arXiv](https://arxiv.org/abs/2310.11040)]
   </div>
+</div>
+
 </div>
