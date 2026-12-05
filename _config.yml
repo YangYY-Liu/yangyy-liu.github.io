@@ -23,6 +23,13 @@ author:
   name             : "Yang Liu (刘洋)"
   avatar           : "/figures/me.jpg"
   bio              : "Ph.D. Student"
+  interests        :
+    - Multimodal Learning
+    - Medical Imaging
+    - Explainable AI
+    - Concept Bottleneck Models
+    - Vision-Language Models
+    - Image Registration
   location         : "Chengdu, China"
   employer         : "University of Electronic Science and Technology of China"
   pubmed           :
