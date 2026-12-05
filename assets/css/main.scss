@@ -99,7 +99,7 @@
 
     @include breakpoint($small) {
       display: grid;
-      grid-template-columns: 3.25rem 4.75rem minmax(0, 1fr);
+      grid-template-columns: 3.6rem 4.75rem minmax(0, 1fr);
       gap: 0.5rem;
     }
   }
@@ -117,22 +117,30 @@
 .news-tag {
   justify-self: start;
   align-self: baseline;
-  padding: 0.05rem 0.45rem;
-  border: 1px solid #b8cdf5;
-  border-radius: 999px;
   color: #174ea6;
-  background-color: #eef4ff;
   font-size: 0.68rem;
   font-weight: 600;
   line-height: 1.5;
   letter-spacing: 0.02em;
   white-space: nowrap;
+
+  &::before {
+    content: "[";
+    margin-right: 0.1rem;
+    color: #b9bec3;
+    font-weight: 400;
+  }
+
+  &::after {
+    content: "]";
+    margin-left: 0.1rem;
+    color: #b9bec3;
+    font-weight: 400;
+  }
 }
 
 .news-tag--model {
-  border-color: #a9dcc0;
   color: #146341;
-  background-color: #eaf7f0;
 }
 
 .homepage-scroll--publications {
