@@ -2,7 +2,7 @@
 
 <sup>*</sup> Equal contribution.
 
-<div class="homepage-scroll" markdown="1">
+<div class="homepage-scroll homepage-scroll--publications" role="region" aria-labelledby="-publications" tabindex="0" markdown="1">
 
 <div class="paper-box">
   <div class="paper-box-image">
