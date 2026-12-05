@@ -32,7 +32,7 @@ Yuyang Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Zequn Xie<sup>*</sup>, Junjie W
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="paper-tag">MLLM</span> <span class="paper-tag">Medical Imaging</span> **BreastGPT: A Multimodal Large Language Model for the Full Spectrum of Breast Cancer Clinical Routine**
+<span class="paper-tag">MLLM</span> **BreastGPT: A Multimodal Large Language Model for the Full Spectrum of Breast Cancer Clinical Routine**
 
 **Yang Liu**, Jiajin Zhang, Danyang Tu, Yaojun Hu, Jiao Qu, Jiuyu Zhang, Yu Shi, Wei Fang, Shi Gu, Ling Zhang, Yingda Xia
 
@@ -70,7 +70,7 @@ Bingguang Hao<sup>*</sup>, Zengzhuang Xu<sup>*</sup>, Yuntao Wen<sup>*</sup>, Xi
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="paper-tag">MLLM</span> <span class="paper-tag">Medical Imaging</span> **SeVeR: Selective Visual Exposure for Multimodal Medical Image Question Answering**
+<span class="paper-tag">MLLM</span> **SeVeR: Selective Visual Exposure for Multimodal Medical Image Question Answering**
 
 Yaojun Hu<sup>*</sup>, Danyang Tu<sup>*</sup>, **Yang Liu**, Jiajin Zhang, Yingda Xia, Jian Wu, Haochao Ying, Ling Zhang
 
@@ -108,7 +108,7 @@ Paper coming soon.
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="paper-tag">XAI</span> <span class="paper-tag">Medical Imaging</span> **Multiparameter concept-based interpretable model for early breast cancer diagnosis and structured reporting: a multi-center, multi-reader, radiologist-in-the-loop study**
+<span class="paper-tag">Medical Imaging</span> **Multiparameter concept-based interpretable model for early breast cancer diagnosis and structured reporting: a multi-center, multi-reader, radiologist-in-the-loop study**
 
 Jiao Qu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Mengmei Zhang, ..., Su Lui
 
@@ -164,7 +164,7 @@ Zengzhuang Xu<sup>*</sup>, Bingguang Hao<sup>*</sup>, Zechuan Wang<sup>*</sup>, 
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
-<span class="paper-tag">XAI</span> <span class="paper-tag">Medical Imaging</span> **A concept-based interpretable model for the diagnosis of choroid neoplasias using multimodal data**
+<span class="paper-tag">Medical Imaging</span> **A concept-based interpretable model for the diagnosis of choroid neoplasias using multimodal data**
 
 Yifan Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Yue Yang, Michael S. Yao, Wenli Yang, Xuehui Shi, Lihong Yang, Dongjun Li, Yueming Liu, James C. Gee, Xuan Yang, Wenbin Wei, Shi Gu
 
