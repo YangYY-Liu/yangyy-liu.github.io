@@ -59,6 +59,11 @@
     margin-bottom: 0;
   }
 
+  &--models {
+    --homepage-section-limit: 32rem;
+    max-height: Min(var(--homepage-section-limit), 70svh);
+  }
+
   &--publications {
     --homepage-section-limit: 38rem;
     max-height: Min(var(--homepage-section-limit), 68svh);

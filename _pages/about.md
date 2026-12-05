@@ -58,6 +58,8 @@ My research interests include multimodal learning, medical imaging, explainable 
 
 </div>
 
+{% include_relative includes/models.md %}
+
 {% include_relative includes/pubs.md %}
 
 {% include_relative includes/honors.md %}
