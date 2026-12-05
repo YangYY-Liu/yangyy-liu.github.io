@@ -6,17 +6,17 @@ main:
   - title: "News"
     url: "/#-news"
 
-  - title: "Education"
-    url: "/#-education"
-
-  - title: "Experiences"
-    url: "/#-experiences"
-
   - title: "Models"
     url: "/#-model-releases"
 
   - title: "Publications"
     url: "/#-publications"
+
+  - title: "Education"
+    url: "/#-education"
+
+  - title: "Experiences"
+    url: "/#-experiences"
 
   - title: "Awards"
     url: "/#-awards"
