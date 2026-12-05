@@ -17,7 +17,7 @@ LingSante Team, Ant Group (Inclusion AI)
 
 *LingSante-3.1-flash: open-weight medical model (560B MoE, 25B activated per token, 1M context), released 11/2026 under MIT License.*
 
-[Blog](https://developer.ant-ling.com/en/blogs/lingsante-3.1-flash) [Models](https://huggingface.co/inclusionAI/LingSante-3.1-flash) [ModelScope](https://www.modelscope.cn/models/inclusionAI/LingSante-3.1-flash)
+[Blog](https://developer.ant-ling.com/en/blogs/lingsante-3.1-flash) [Hugging Face](https://huggingface.co/inclusionAI/LingSante-3.1-flash) [ModelScope](https://www.modelscope.cn/models/inclusionAI/LingSante-3.1-flash)
   </div>
 </div>
 
