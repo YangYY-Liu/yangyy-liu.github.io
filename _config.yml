@@ -22,9 +22,9 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yang Liu (刘洋)"
   avatar           : "/figures/me.jpg"
-  bio              : "Ph.D. Student · UESTC"
+  bio              : "Ph.D. Student"
   location         : "Chengdu, China"
-  employer         :
+  employer         : "University of Electronic Science and Technology of China"
   pubmed           :
   googlescholar    : "https://scholar.google.com/citations?user=Hb3FwQoAAAAJ&hl=en"
   email            : "liu.yang.mine@gmail.com"
@@ -44,7 +44,7 @@ author:
   lastfm           :
   linkedin         : # e.g., "linkedin username"
   dblp             : # e.g., "https://dblp.org/pid/xx/xxxx.html"
-  orcid            : # e.g., "https://orcid.org/xxxx"
+  orcid            : "https://orcid.org/0009-0009-4266-2209"
   pinterest        :
   soundcloud       :
   stackoverflow    : # http://stackoverflow.com/users/123456/username
