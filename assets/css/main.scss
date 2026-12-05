@@ -99,12 +99,19 @@
 
     @include breakpoint($small) {
       display: grid;
-      grid-template-columns: 3.6rem 4.75rem minmax(0, 1fr);
+      grid-template-columns: 7.2rem minmax(0, 1fr);
       gap: 0.5rem;
     }
   }
 
-  li > span:not(.news-tag) {
+  .news-meta {
+    display: inline-flex;
+    align-items: baseline;
+    gap: 0.4rem;
+    white-space: nowrap;
+  }
+
+  li > span:last-child {
     flex: 1 1 100%;
   }
 
@@ -115,8 +122,6 @@
 }
 
 .news-tag {
-  justify-self: start;
-  align-self: baseline;
   color: #174ea6;
   font-size: 0.68rem;
   font-weight: 600;
