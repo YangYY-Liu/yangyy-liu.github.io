@@ -10,7 +10,7 @@ redirect_from:
 
 <span class="anchor" id="about-me"></span>
 
-<div class="homepage-scroll homepage-bio" markdown="1">
+<div class="homepage-scroll homepage-bio" role="region" aria-label="About Me" tabindex="0" markdown="1">
 
 I am a Ph.D. student at the [University of Electronic Science and Technology of China (UESTC)](https://en.uestc.edu.cn/), supervised by Prof. Shi Gu at the Brain and Intelligence Lab. I received my Bachelor's degree in Computer Science and Technology (Big Data) from [Xidian University](https://en.xidian.edu.cn/) in 2020.
 
@@ -20,7 +20,7 @@ My research interests include multimodal learning, medical imaging, explainable 
 
 # 📰 News
 
-<div class="homepage-scroll homepage-news" markdown="1">
+<div class="homepage-scroll homepage-news" role="region" aria-labelledby="-news" tabindex="0" markdown="1">
 
 - <span class="news-tag news-tag--model">Model</span> <time datetime="2026-11">11/2026</time> <span>Released [**LingSante-3.1-flash**](https://developer.ant-ling.com/en/blogs/lingsante-3.1-flash), an open-weight 560B medical model for medical reasoning and long-horizon clinical workflows, with **Ant Group Inclusion AI**.</span>
 - <span class="news-tag news-tag--paper">Paper</span> <time datetime="2026-11">11/2026</time> <span>Released a [technical report](https://arxiv.org/abs/2611.17041) on **efficient multi-agent deep research** in collaboration with **Ant Group**.</span>
