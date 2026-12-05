@@ -22,11 +22,7 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Yang Liu (刘洋)"
   avatar           : "/figures/me.jpg"
-  bio              : "Ph.D. Student"
-  interests        :
-    - Agentic RL
-    - MLLM
-    - Medical Imaging
+  bio              : "Ph.D. Student at the Brain and Intelligence Lab. Working on agentic RL, multimodal LLMs, and medical imaging."
   location         : "Chengdu, China"
   employer         : "University of Electronic Science and Technology of China"
   pubmed           :
