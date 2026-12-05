@@ -160,6 +160,26 @@
       height: 100%;
     }
 
+    a {
+      display: block;
+      height: 100%;
+      cursor: zoom-in;
+      border-radius: 3px;
+
+      img {
+        transition: opacity 0.15s ease-in-out;
+      }
+
+      &:hover img {
+        opacity: 0.88;
+      }
+
+      &:focus-visible {
+        outline: 2px solid $info-color;
+        outline-offset: 2px;
+      }
+    }
+
     img {
       display: block;
       width: 100%;

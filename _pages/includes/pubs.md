@@ -7,7 +7,9 @@
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <img src="/figures/projects/lead-rl.png" alt="LEAD-RL framework overview">
+      <a class="paper-figure" href="/figures/projects/lead-rl.png" title="LEAD-RL framework overview">
+        <img src="/figures/projects/lead-rl.png" alt="LEAD-RL framework overview">
+      </a>
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
@@ -24,7 +26,9 @@ Yuyang Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Zequn Xie<sup>*</sup>, Junjie W
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <img src="/figures/projects/breastgpt.png" alt="BreastGPT project preview">
+      <a class="paper-figure" href="/figures/projects/breastgpt.png" title="BreastGPT project preview">
+        <img src="/figures/projects/breastgpt.png" alt="BreastGPT project preview">
+      </a>
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
@@ -41,7 +45,9 @@ Yuyang Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Zequn Xie<sup>*</sup>, Junjie W
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <img src="/figures/projects/emnlp2026.png" alt="HardGen project preview">
+      <a class="paper-figure" href="/figures/projects/emnlp2026.png" title="HardGen project preview">
+        <img src="/figures/projects/emnlp2026.png" alt="HardGen project preview">
+      </a>
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
@@ -58,7 +64,9 @@ Bingguang Hao<sup>*</sup>, Zengzhuang Xu<sup>*</sup>, Yuntao Wen<sup>*</sup>, Xi
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <img src="/figures/projects/eccv2026.png" alt="SeVeR project preview">
+      <a class="paper-figure" href="/figures/projects/eccv2026.png" title="SeVeR project preview">
+        <img src="/figures/projects/eccv2026.png" alt="SeVeR project preview">
+      </a>
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
@@ -75,7 +83,9 @@ Paper coming soon.
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <img src="/figures/projects/cvpr2026.png" alt="OA-CBM project preview">
+      <a class="paper-figure" href="/figures/projects/cvpr2026.png" title="OA-CBM project preview">
+        <img src="/figures/projects/cvpr2026.png" alt="OA-CBM project preview">
+      </a>
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
@@ -92,7 +102,9 @@ Paper coming soon.
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <img src="/figures/projects/BMCMedicine2026.png" alt="Breast cancer diagnosis project preview">
+      <a class="paper-figure" href="/figures/projects/BMCMedicine2026.png" title="Breast cancer diagnosis project preview">
+        <img src="/figures/projects/BMCMedicine2026.png" alt="Breast cancer diagnosis project preview">
+      </a>
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
@@ -109,7 +121,9 @@ Jiao Qu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Mengmei Zhang, ..., Su Lui
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <img src="/figures/projects/FunReason-MT.png" alt="FunReason-MT project preview">
+      <a class="paper-figure" href="/figures/projects/FunReason-MT.png" title="FunReason-MT project preview">
+        <img src="/figures/projects/FunReason-MT.png" alt="FunReason-MT project preview">
+      </a>
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
@@ -125,7 +139,9 @@ Zengzhuang Xu<sup>*</sup>, Bingguang Hao<sup>*</sup>, Zechuan Wang<sup>*</sup>, 
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <img src="/figures/projects/cvpr2025.png" alt="Hybrid CBM project preview">
+      <a class="paper-figure" href="/figures/projects/cvpr2025.png" title="Hybrid CBM project preview">
+        <img src="/figures/projects/cvpr2025.png" alt="Hybrid CBM project preview">
+      </a>
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
@@ -142,7 +158,9 @@ Zengzhuang Xu<sup>*</sup>, Bingguang Hao<sup>*</sup>, Zechuan Wang<sup>*</sup>, 
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <img src="/figures/projects/nature_comm2025.png" alt="Multimodal concept model project preview">
+      <a class="paper-figure" href="/figures/projects/nature_comm2025.png" title="Multimodal concept model project preview">
+        <img src="/figures/projects/nature_comm2025.png" alt="Multimodal concept model project preview">
+      </a>
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
@@ -159,7 +177,9 @@ Yifan Wu<sup>*</sup>, **Yang Liu<sup>*</sup>**, Yue Yang, Michael S. Yao, Wenli 
 <div class="paper-box">
   <div class="paper-box-image">
     <div>
-      <img src="/figures/projects/miccai2023.png" alt="Pathological image registration project preview">
+      <a class="paper-figure" href="/figures/projects/miccai2023.png" title="Pathological image registration project preview">
+        <img src="/figures/projects/miccai2023.png" alt="Pathological image registration project preview">
+      </a>
     </div>
   </div>
   <div class="paper-box-text" markdown="1">
